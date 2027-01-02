@@ -25,7 +25,7 @@ class ApplicationStatus(str, Enum):
 
 
 
-class Application(BaseModel):
+class InternApplication(BaseModel):
     company: str
     position: str
     location: str
